@@ -10,8 +10,8 @@ export function usePokemon() {
             try {
                 const pokemonList = await getPokemonList();
 
-                const pokemonData = await Promise.all(pokemonList.map((pokemon) => getPokemonDetails(pokemon.rl)));
-
+                const pokemonData = await Promise.all(pokemonList.map((pokemon) => getPokemonDetails(pokemon.url)));
+                
                 const formatted = pokemonData.map((pokemon) => ({
                     id: pokemon.id,
                     name: pokemon.name,
@@ -28,6 +28,6 @@ export function usePokemon() {
 
         loadPokemon();
     }, []);
-
+    
     return {pokemon, loading,};
 }
