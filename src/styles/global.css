@@ -4,12 +4,41 @@
     box-sizing: border-box;
 }
 body {
-    font-family: sans-serif;
+    min-height: 100vh;
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #e53935 0%,
+        #e53935 48%,
+        #222 48%,
+        #222 52%,
+        #ffffff 52%,
+        #ffffff 100%
+    );
+
+    background-attachment: fixed;
+}
+#root {
+    width: 100%;
+}
+.app {
+    max-width: 1200px;
+    margin: 0 auto;
     padding: 2rem;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
 }
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1rem;
-    margin-top: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.7rem;
+}
+.instructions {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: white;
 }

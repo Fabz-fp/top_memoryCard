@@ -39,7 +39,11 @@ function App() {
   }
 
   return (
-    <>
+    <main className="app">
+      <h1>Pokemon Memory Game</h1>
+
+      <p className="instructions">Click a Pokémon once.<br />Clicking the same one twice resets your score.</p>
+
       <Scoreboard score={score} bestScore={bestScore} />
 
       <div className="card-grid">
@@ -53,7 +57,7 @@ function App() {
           )
         )}
       </div>
-    </>
+    </main>
   );
 }
 
